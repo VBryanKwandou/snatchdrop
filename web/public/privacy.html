@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Privacy · Snatchdrop</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" /><link rel="stylesheet" href="/legal.css" />
+</head>
+<body><main>
+<a class="back" href="/"><img src="/favicon.svg" alt="" />Snatchdrop</a>
+<h1>Privacy</h1>
+<p class="meta">Last updated 12 December 2026</p>
+<p>Snatchdrop is a game. We collect as little as we can, and most of what we touch is already public on Solana.</p>
+
+<h2>What the website uses</h2>
+<ul>
+<li>No accounts, no cookies, no analytics or ad trackers.</li>
+<li>Your theme and language choice are saved in your own browser (<code>localStorage</code>).</li>
+<li>If you connect a wallet on the website, we read its public address to check for a Seeker Genesis Token. The site never asks your wallet to sign anything.</li>
+</ul>
+
+<h2>What the Android app sends</h2>
+<ul>
+<li>Your public wallet address, to check for a Seeker Genesis Token on Solana mainnet and to build your claim.</li>
+<li>The result of each duel (won or lost, number of hits, duration), to check the claim is fair.</li>
+<li>The camera picture never leaves your phone. It is only drawn behind the coins. The gyroscope is read on the phone to move the view.</li>
+</ul>
+
+<h2>What ends up on chain</h2>
+<p>Every claim is a Solana devnet transaction. It carries your public address and a memo such as <code>snatchdrop|v1|2026-12-12|&lt;token address&gt;</code>. Blockchain records are public and cannot be deleted by us or by you.</p>
+
+<h2>Third parties</h2>
+<ul>
+<li>Market data comes from CoinGecko. Our server calls CoinGecko; your device does not send it anything about you.</li>
+<li>Token logos load from CoinGecko and GeckoTerminal image servers, which see your IP address like any image host.</li>
+<li>The site and its API run on Vercel, which keeps standard request logs.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Open an issue on the <a href="https://github.com/bryankwandou/snatchdrop/issues">project repository</a>.</p>
+</main></body>
+</html>

@@ -1,0 +1,386 @@
+{
+ "updatedAt": "2026-12-11T17:29:30.480Z",
+ "source": "CoinGecko API (onchain: trending pools, OHLCV, token info)",
+ "villains": [
+  {
+   "id": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+   "token": {
+    "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+    "symbol": "Punch",
+    "name": "パンチ",
+    "image": "https://coin-images.coingecko.com/coins/images/102171922/large/resized-custom_%281%29.jpg?1770780738"
+   },
+   "pool": {
+    "name": "Punch / SOL",
+    "liquidityUsd": 415299,
+    "volume24hUsd": 12748247
+   },
+   "priceUsd": 0.003839071017246875,
+   "change24h": 627.196,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 632,
+    "hp": 262,
+    "minions": 1,
+    "dump": false,
+    "sellRatio": 0.74,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 7424,
+    "sigmaPct": 45.6,
+    "top10": 14.6374,
+    "gtScore": 82
+   },
+   "prize": {
+    "dailyUsd": 2076.49,
+    "perCatchUsd": 20.76,
+    "guestPerCatchUsd": 5.19
+   },
+   "archetype": "jitter"
+  },
+  {
+   "id": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+   "token": {
+    "address": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+    "symbol": "TWO",
+    "name": "TwoStrangers",
+    "image": "https://coin-images.coingecko.com/coins/images/102180636/large/sje2wjw2pf30losm0bzis3h7mwup.?1796870949"
+   },
+   "pool": {
+    "name": "TWO / SOL",
+    "liquidityUsd": 74583,
+    "volume24hUsd": 1852490
+   },
+   "priceUsd": 0.0008605724613431822,
+   "change24h": -41.13,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1416,
+    "hp": 187,
+    "minions": 1,
+    "dump": false,
+    "sellRatio": 0.88,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 53,
+    "sigmaPct": 19.5,
+    "top10": 17.4787,
+    "gtScore": 82
+   },
+   "prize": {
+    "dailyUsd": 372.91,
+    "perCatchUsd": 3.73,
+    "guestPerCatchUsd": 0.93
+   },
+   "archetype": "warden"
+  },
+  {
+   "id": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+   "token": {
+    "address": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+    "symbol": "bob",
+    "name": "bob",
+    "image": "https://assets.geckoterminal.com/3sz37qqzqkcl4p8fl4doqul03tph"
+   },
+   "pool": {
+    "name": "bob / SOL",
+    "liquidityUsd": 26440,
+    "volume24hUsd": 1597955
+   },
+   "priceUsd": 0.00013230121741405126,
+   "change24h": -53.974,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1132,
+    "hp": 142,
+    "minions": 3,
+    "dump": false,
+    "sellRatio": 0.85,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 25,
+    "sigmaPct": 28.9,
+    "top10": 31.2074,
+    "gtScore": 72
+   },
+   "prize": {
+    "dailyUsd": 132.2,
+    "perCatchUsd": 1.32,
+    "guestPerCatchUsd": 0.33
+   },
+   "archetype": "hoarder"
+  },
+  {
+   "id": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+   "token": {
+    "address": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+    "symbol": "QEPE",
+    "name": "Quantum Pepe",
+    "image": "https://coin-images.coingecko.com/coins/images/102180650/large/sw0fw9thlxak2tzzevt84bio2smz.?1796974878"
+   },
+   "pool": {
+    "name": "QEPE / WBTC",
+    "liquidityUsd": 55898,
+    "volume24hUsd": 1206732
+   },
+   "priceUsd": 0.00028446526705626753,
+   "change24h": -30.598,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1393,
+    "hp": 175,
+    "minions": 2,
+    "dump": false,
+    "sellRatio": 0.71,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 42,
+    "sigmaPct": 20.2,
+    "top10": 27.166,
+    "gtScore": 79
+   },
+   "prize": {
+    "dailyUsd": 279.49,
+    "perCatchUsd": 2.79,
+    "guestPerCatchUsd": 0.7
+   },
+   "archetype": "warden"
+  },
+  {
+   "id": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+   "token": {
+    "address": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+    "symbol": "MOONCAT",
+    "name": "MOONCAT",
+    "image": "https://assets.geckoterminal.com/8xe85ub5rkyoua8stvci080tz52d"
+   },
+   "pool": {
+    "name": "MOONCAT / WBTC",
+    "liquidityUsd": 55032,
+    "volume24hUsd": 4697559
+   },
+   "priceUsd": 0.00030300618843434515,
+   "change24h": 610.905,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1109,
+    "hp": 174,
+    "minions": 2,
+    "dump": false,
+    "sellRatio": 0.79,
+    "freeze": false,
+    "mint": false,
+    "newPool": true,
+    "ageHours": 16,
+    "sigmaPct": 29.7,
+    "top10": 27.8054,
+    "gtScore": 66
+   },
+   "prize": {
+    "dailyUsd": 137.58,
+    "perCatchUsd": 1.38,
+    "guestPerCatchUsd": 0.34
+   },
+   "archetype": "jitter"
+  },
+  {
+   "id": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+   "token": {
+    "address": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+    "symbol": "BITPE",
+    "name": "Bitcoin Pepe",
+    "image": "https://assets.geckoterminal.com/pkqjkzgi4vl3wwyfsjvjijsldzn6"
+   },
+   "pool": {
+    "name": "BITPE / SOL",
+    "liquidityUsd": 47197,
+    "volume24hUsd": 3198829
+   },
+   "priceUsd": 0.00047193085389859996,
+   "change24h": 72.597,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1104,
+    "hp": 167,
+    "minions": 0,
+    "dump": false,
+    "sellRatio": 0.69,
+    "freeze": false,
+    "mint": false,
+    "newPool": true,
+    "ageHours": 24,
+    "sigmaPct": 29.9,
+    "top10": 8.2359,
+    "gtScore": 62
+   },
+   "prize": {
+    "dailyUsd": 117.99,
+    "perCatchUsd": 1.18,
+    "guestPerCatchUsd": 0.29
+   },
+   "archetype": "jitter"
+  },
+  {
+   "id": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+   "token": {
+    "address": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+    "symbol": "PENGUIN",
+    "name": "Nietzschean Penguin",
+    "image": "https://coin-images.coingecko.com/coins/images/71738/large/pxj105e7lnk78m1rao0mub8oosl3.?1769124404"
+   },
+   "pool": {
+    "name": "PENGUIN / SOL",
+    "liquidityUsd": 144522,
+    "volume24hUsd": 425426
+   },
+   "priceUsd": 0.0007203317580447108,
+   "change24h": 172.523,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1495,
+    "hp": 216,
+    "minions": 4,
+    "dump": false,
+    "sellRatio": 0.85,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 7894,
+    "sigmaPct": 16.8,
+    "top10": 41.8298,
+    "gtScore": 66
+   },
+   "prize": {
+    "dailyUsd": 722.61,
+    "perCatchUsd": 7.23,
+    "guestPerCatchUsd": 1.81
+   },
+   "archetype": "hoarder"
+  },
+  {
+   "id": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
+   "token": {
+    "address": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+    "symbol": "パンチ",
+    "name": "Justice for punch",
+    "image": "https://assets.geckoterminal.com/8s22xb13nf0tqpob96ujm5jx4213"
+   },
+   "pool": {
+    "name": "パンチ / SOL",
+    "liquidityUsd": 24070,
+    "volume24hUsd": 2354697
+   },
+   "priceUsd": 0.00010919770720548606,
+   "change24h": 357.614,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 600,
+    "hp": 138,
+    "minions": 2,
+    "dump": false,
+    "sellRatio": 0.8,
+    "freeze": false,
+    "mint": false,
+    "newPool": true,
+    "ageHours": 9,
+    "sigmaPct": 55.2,
+    "top10": 24.8434,
+    "gtScore": 68
+   },
+   "prize": {
+    "dailyUsd": 60.17,
+    "perCatchUsd": 0.6,
+    "guestPerCatchUsd": 0.15
+   },
+   "archetype": "jitter"
+  },
+  {
+   "id": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+   "token": {
+    "address": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+    "symbol": "Poppy",
+    "name": "Justice For Poppy",
+    "image": "https://coin-images.coingecko.com/coins/images/102180577/large/hkm10wz4mnqv77iqnqjk7n7iz0kz.?1796735867"
+   },
+   "pool": {
+    "name": "Poppy / SOL",
+    "liquidityUsd": 46498,
+    "volume24hUsd": 1102108
+   },
+   "priceUsd": 0.00033544763630088416,
+   "change24h": 134.549,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1035,
+    "hp": 167,
+    "minions": 2,
+    "dump": false,
+    "sellRatio": 0.73,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 98,
+    "sigmaPct": 32.2,
+    "top10": 29.6623,
+    "gtScore": 75
+   },
+   "prize": {
+    "dailyUsd": 232.49,
+    "perCatchUsd": 2.32,
+    "guestPerCatchUsd": 0.58
+   },
+   "archetype": "jitter"
+  },
+  {
+   "id": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+   "token": {
+    "address": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+    "symbol": "LDR",
+    "name": "Lean Directory",
+    "image": "https://coin-images.coingecko.com/coins/images/102180638/large/3wayc6rm6j1rrlmuc50femsmkflj.?1796871465"
+   },
+   "pool": {
+    "name": "LDR / SOL",
+    "liquidityUsd": 25488,
+    "volume24hUsd": 170170
+   },
+   "priceUsd": 0.00014416538573566436,
+   "change24h": 16.326,
+   "hidden": false,
+   "reasons": [],
+   "stats": {
+    "attackMs": 1691,
+    "hp": 141,
+    "minions": 2,
+    "dump": false,
+    "sellRatio": 0.91,
+    "freeze": false,
+    "mint": false,
+    "newPool": false,
+    "ageHours": 60,
+    "sigmaPct": 10.3,
+    "top10": 29.1775,
+    "gtScore": 66
+   },
+   "prize": {
+    "dailyUsd": 127.44,
+    "perCatchUsd": 1.27,
+    "guestPerCatchUsd": 0.32
+   },
+   "archetype": "warden"
+  }
+ ]
+}

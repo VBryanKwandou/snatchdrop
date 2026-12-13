@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snatchdrop · Airdrops you have to fight for</title>
+    <meta name="description" content="Trending Solana coins float in your room. Each one has a guard built from the token's real CoinGecko data. Beat it, sign with your wallet, keep the drop. For Solana Seeker and Android." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://snatchdrop.vercel.app/" />
+    <meta name="theme-color" content="#f2ecdf" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#14110d" media="(prefers-color-scheme: dark)" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://snatchdrop.vercel.app/" />
+    <meta property="og:title" content="Snatchdrop · Airdrops you have to fight for" />
+    <meta property="og:description" content="Trending Solana coins, each guarded by a villain built from its live CoinGecko data. Beat it, sign, keep the drop." />
+    <meta property="og:image" content="https://snatchdrop.vercel.app/media/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        var d = 'light'
+        try { d = localStorage.getItem('sd.theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light') } catch (e) {}
+        document.documentElement.dataset.theme = d
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Snatchdrop needs JavaScript to show today's coins.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

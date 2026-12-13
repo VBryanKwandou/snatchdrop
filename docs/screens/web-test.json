@@ -1,0 +1,17 @@
+{
+ "console": [],
+ "failed": [
+  "http://localhost:5173/api/villains net::ERR_ABORTED",
+  "http://localhost:5173/api/villains net::ERR_ABORTED"
+ ],
+ "steps": [
+  "cards=10 coins=5 anims=71",
+  "duel: {'result': 'won', 'taps': 31, 'ms': 3227}",
+  "theme=dark",
+  "lang=id title=Airdrop yang harus kamu rebut.",
+  "lang=ja dir=ltr note=1 h1=戦わなければならないエアドロップ。",
+  "lang=ar dir=rtl note=1 h1=إنزالات جوية عليك القتال من أجلها.",
+  "seeker result: No Seeker Genesis Token in this wallet. You can still play as a guest.",
+  "mobile scrollWidth=390 (viewport 390)"
+ ]
+}

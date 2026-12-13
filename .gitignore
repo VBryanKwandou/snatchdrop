@@ -1,0 +1,27 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+keystore.properties
+*keypair*.json
+treasury*.json
+.vercel/
+dist/
+build/
+.expo/
+app/android/
+*.apk
+*.aab
+studio/out/
+studio/.venv/
+studio/cache/
+__pycache__/
+*.log
+.DS_Store
+
+# template tooling, not part of the product
+app/.agents/
+app/.claude/
+app/skills-lock.json

@@ -1,0 +1,16 @@
+{
+  "voice": "en-US-AndrewNeural",
+  "rate": "+4%",
+  "scenes": [
+    {"id": "hook", "text": "In January, one point eight billion SKR landed on a hundred thousand Seeker phones. By the end of the month, the price had lost almost two thirds."},
+    {"id": "problem", "text": "That is what free tokens do. A study of nine big airdrops found that in some of them, up to sixty-six percent of the tokens were sold quickly, often in the very first transaction after the claim."},
+    {"id": "turn", "text": "So we built Snatchdrop. Airdrops you have to fight for."},
+    {"id": "hunt", "text": "Open the app, and today's trending Solana tokens from CoinGecko float around your room. Tilt the phone to look around. Every coin has a guard."},
+    {"id": "data", "text": "Every guard is built from live market data. Volatility sets how fast it swings. Liquidity sets its health and the prize. Top holders show up as helpers. More sellers than buyers, and it hits harder. Honeypots and thin pools never appear at all."},
+    {"id": "duel", "text": "Tap to hit. When it glows, swipe to dodge. The server checks every fight, so a bot tapping faster than a human gets nothing."},
+    {"id": "claim", "text": "Win, and the server hands you a claim with the network fee already paid. You sign it with Mobile Wallet Adapter, and the prize lands on Solana devnet."},
+    {"id": "seeker", "text": "A Seeker Genesis Token means one player at full prize. Any other wallet plays as a guest for a quarter, and each one still has to win a real fight."},
+    {"id": "proof", "text": "Every catch is written on chain with a memo, so anyone can count them."},
+    {"id": "close", "text": "Snatchdrop. Airdrops you have to fight for."}
+  ]
+}

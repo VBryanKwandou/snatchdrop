@@ -1,0 +1,38 @@
+[
+  {
+    "id": "phantom",
+    "name": "Phantom",
+    "icon": "/wallets/phantom.svg",
+    "url": "https://phantom.app"
+  },
+  {
+    "id": "solflare",
+    "name": "Solflare",
+    "icon": "/wallets/solflare.svg",
+    "url": "https://solflare.com"
+  },
+  {
+    "id": "backpack",
+    "name": "Backpack",
+    "icon": "/wallets/backpack.png",
+    "url": "https://backpack.app"
+  },
+  {
+    "id": "coinbase",
+    "name": "Coinbase Wallet",
+    "icon": "/wallets/coinbase.svg",
+    "url": "https://chrome.google.com/webstore/detail/coinbase-wallet-extension/hnfanknocfeofbddgcijnmhnfnkdnaad"
+  },
+  {
+    "id": "trust",
+    "name": "Trust",
+    "icon": "/wallets/trust.svg",
+    "url": "https://trustwallet.com"
+  },
+  {
+    "id": "ledger",
+    "name": "Ledger",
+    "icon": "/wallets/ledger.svg",
+    "url": "https://ledger.com"
+  }
+]
