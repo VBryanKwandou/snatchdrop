@@ -13,9 +13,9 @@ export function Ticker({ villains }: { villains: Villain[] | null }) {
     </span>
   ))
   return (
-    <div className="ticker" aria-label="Trending Solana pools on CoinGecko">
+    <div className="ticker" aria-label="Trending Solana pools. Source: GeckoTerminal">
       <div className="ticker-track">
-        {list.length ? row(0) : <span>CoinGecko · Solana · trending pools</span>}
+        {list.length ? row(0) : <span>Source: GeckoTerminal · Solana · trending pools</span>}
         <span aria-hidden="true" className="ticker-copy">{row(1)}</span>
       </div>
     </div>

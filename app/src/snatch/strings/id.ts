@@ -25,6 +25,7 @@ const id: Record<Key, string> = {
   'card.attack': 'Memukul tiap {s} dtk',
   'card.hp': '{n} HP',
   'card.helpers': '{n} anak buah',
+  'card.helper': '{n} anak buah',
   'card.prize': '{amount} per tangkapan',
   'card.guest': 'tamu {amount}',
 

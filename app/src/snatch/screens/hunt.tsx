@@ -114,7 +114,7 @@ export function HuntScreen() {
       </View>
       {denied && <T v="small">{t('hunt.cameraDenied')}</T>}
       {q.isError && <T v="small" color={c.brick}>{t('hunt.error')}</T>}
-      {q.data && <T v="small">{t('hunt.updated', { time: updated })}</T>}
+      {q.data && <T v="small">Source: GeckoTerminal · {updated}</T>}
       {q.data && <T v="small">{t('hunt.valueNote')}</T>}
       {q.data && visible.length === 0 && <T v="body">{t('hunt.empty')}</T>}
 
@@ -158,7 +158,7 @@ function VillainRow({ v, lang }: { v: Villain; lang: string }) {
             <T v="kicker" color={c.signal}>{t(`arch.${v.archetype}`)}</T>
             <T v="small" numberOfLines={1}>
               {t('card.attack', { s: (v.stats.attackMs / 1000).toFixed(1) })} · {t('card.hp', { n: v.stats.hp })}
-              {v.stats.minions > 0 ? ` · ${t('card.helpers', { n: v.stats.minions })}` : ''}
+              {v.stats.minions > 0 ? ` · ${t(v.stats.minions === 1 ? 'card.helper' : 'card.helpers', { n: v.stats.minions })}` : ''}
             </T>
           </View>
           <View style={{ alignItems: 'flex-end', gap: 2 }}>

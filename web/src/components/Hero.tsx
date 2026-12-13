@@ -75,7 +75,7 @@ export function Hero({ villains }: { villains: Villain[] | null }) {
               <PhoneGame villains={villains} lang={lang} />
             </div>
           </div>
-          <p className="stage-cap"><a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">{t('footer.data')}</a> · Solana devnet</p>
+          <p className="stage-cap"><a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a> · Solana devnet</p>
         </div>
       </div>
     </section>

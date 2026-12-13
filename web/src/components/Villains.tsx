@@ -103,7 +103,7 @@ export function Villains({ data, error }: { data: VillainsResponse | null; error
             : Array.from({ length: 6 }, (_, i) => <div className="skeleton" key={i} />)}
         </div>
         <p className="attrib">
-          <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">Data provided by CoinGecko</a>
+          <a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a>
           {updated && <span>· {t('villains.updated')} {updated.toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit' })}</span>}
         </p>
       </div>

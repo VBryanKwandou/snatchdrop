@@ -107,7 +107,7 @@ export function Footer() {
           <a className="brand" href="#top"><Logo /><span>Snatchdrop</span></a>
           <p>{t('hero.title')}</p>
           <p className="cg">
-            <a href="https://www.coingecko.com/en/api" target="_blank" rel="noreferrer">{t('footer.data')}</a>
+            <a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a>
           </p>
         </div>
         <nav aria-label="Sections">

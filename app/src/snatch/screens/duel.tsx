@@ -179,7 +179,7 @@ function Intro({ v }: { v: Villain }) {
       <Row style={{ flexWrap: 'wrap', gap: 8 }}>
         <Stat label={t('card.attack', { s: (v.stats.attackMs / 1000).toFixed(1) })} />
         <Stat label={t('card.hp', { n: v.stats.hp })} />
-        {v.stats.minions > 0 && <Stat label={t('card.helpers', { n: v.stats.minions })} />}
+        {v.stats.minions > 0 && <Stat label={t(v.stats.minions === 1 ? 'card.helper' : 'card.helpers', { n: v.stats.minions })} />}
         <Stat label={t('card.prize', { amount: formatUsd(v.prize.perCatchUsd, lang) })} />
       </Row>
       <View style={{ gap: 6 }}>

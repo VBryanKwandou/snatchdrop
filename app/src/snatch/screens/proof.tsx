@@ -71,8 +71,8 @@ export function ProofScreen() {
           </View>
         </>
       )}
-      <Pressable onPress={() => void Linking.openURL('https://www.coingecko.com/en/api')} accessibilityRole="link">
-        <T v="small" style={{ textDecorationLine: 'underline' }}>{t('proof.data')}</T>
+      <Pressable onPress={() => void Linking.openURL('https://www.geckoterminal.com')} accessibilityRole="link">
+        <T v="small" style={{ textDecorationLine: 'underline' }}>On-chain data provided by GeckoTerminal</T>
       </Pressable>
     </ScrollView>
   )

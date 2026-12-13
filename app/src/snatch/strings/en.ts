@@ -24,6 +24,7 @@ const en = {
   'card.attack': 'Hits every {s} s',
   'card.hp': '{n} HP',
   'card.helpers': '{n} helpers',
+  'card.helper': '{n} helper',
   'card.prize': '{amount} per catch',
   'card.guest': 'guest {amount}',
 
