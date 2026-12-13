@@ -173,7 +173,7 @@ const en = {
   'faq.q5': 'Can I claim the same coin twice?',
   'faq.a5': 'Once per coin per day for each wallet. The claim memo on-chain is what we check.',
 
-  'footer.data': 'Market data provided by CoinGecko',
+  'footer.data': 'On-chain data provided by GeckoTerminal',
   'footer.privacy': 'Privacy',
   'footer.terms': 'Terms',
   'footer.source': 'Source code',

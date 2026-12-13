@@ -92,7 +92,7 @@ const en = {
   'proof.latest': 'Latest claims',
   'proof.none': 'No claims yet.',
   'proof.loading': 'Reading devnet…',
-  'proof.data': 'Market data provided by CoinGecko',
+  'proof.data': 'On-chain data provided by GeckoTerminal',
 
   'me.kicker': 'Your corner',
   'me.wallet': 'Wallet',

@@ -298,7 +298,7 @@ The duel screen has four states.
 | Prize mint | SNATCH mint address, links to the explorer |
 | SOL left for fees | Treasury SOL balance, which pays every claim's fee |
 | Latest claims | The eight most recent claims: time, memo (`snatchdrop|v1|<day>|<token>`) and a link to each transaction |
-| Attribution | "Market data provided by CoinGecko" |
+| Attribution | "On-chain data provided by GeckoTerminal" |
 
 The screen refreshes every 30 seconds and right after the player's own claim.
 
@@ -389,9 +389,9 @@ flowchart TD
 
 | Where | Text |
 |---|---|
-| `/api/villains` response | `"attribution": "Data provided by CoinGecko"`, `"attributionUrl": "https://www.coingecko.com/en/api"`, plus a `source` field naming the endpoints |
+| `/api/villains` response | `"attribution": "On-chain data provided by GeckoTerminal"`, `"attributionUrl": "https://www.geckoterminal.com"`, plus a `source` field naming the endpoints |
 | App, Hunt tab | "CoinGecko data, n min ago" under the coin list |
-| App, Proof tab | "Market data provided by CoinGecko" |
+| App, Proof tab | "On-chain data provided by GeckoTerminal" |
 | Website | Attribution with a link to CoinGecko API next to the villain cards, under the hero arena and in the footer |
 
 ## How a guard is built from market data
@@ -937,8 +937,8 @@ Response `200` (one villain shown; the live response has ten):
       "archetype": "warden"
     }
   ],
-  "attribution": "Data provided by CoinGecko",
-  "attributionUrl": "https://www.coingecko.com/en/api"
+  "attribution": "On-chain data provided by GeckoTerminal",
+  "attributionUrl": "https://www.geckoterminal.com"
 }
 ```
 
@@ -1108,7 +1108,7 @@ The duel shapes the app exchanges with `/api/duel` and `/api/claim` live in the 
 
 The four read-only routes (`/api/villains`, `/api/stats`, `/api/seeker`, `/api/geo`) need no key and accept requests from any origin, so a browser page, a script or another app can call them. The guards change at most every five minutes, so polling faster than that returns the same answer from the edge cache.
 
-If you show the guard data somewhere else, keep the attribution that comes with it: "Data provided by CoinGecko", linking to [coingecko.com/en/api](https://www.coingecko.com/en/api).
+If you show the guard data somewhere else, keep the attribution that comes with it: "On-chain data provided by GeckoTerminal", linking to [geckoterminal.com](https://www.geckoterminal.com).
 
 ### curl and jq
 
@@ -2234,7 +2234,7 @@ The English source of the website copy (`web/src/i18n/en.ts`). Placeholders in b
 | `faq.a4` | If its GeckoTerminal score is under 50 or it is flagged as a honeypot, we leave it out. The game should never point people at a trap. |
 | `faq.q5` | Can I claim the same coin twice? |
 | `faq.a5` | Once per coin per day for each wallet. The claim memo on-chain is what we check. |
-| `footer.data` | Market data provided by CoinGecko |
+| `footer.data` | On-chain data provided by GeckoTerminal |
 | `footer.privacy` | Privacy |
 | `footer.terms` | Terms |
 | `footer.source` | Source code |
@@ -2334,7 +2334,7 @@ The English source of the Android app copy (`app/src/snatch/strings/en.ts`).
 | `proof.latest` | Latest claims |
 | `proof.none` | No claims yet. |
 | `proof.loading` | Reading devnet… |
-| `proof.data` | Market data provided by CoinGecko |
+| `proof.data` | On-chain data provided by GeckoTerminal |
 | `me.kicker` | Your corner |
 | `me.wallet` | Wallet |
 | `me.connect` | Connect wallet |
@@ -2998,7 +2998,7 @@ Layar duel punya empat keadaan.
 | Prize mint | Alamat mint SNATCH, tertaut ke explorer |
 | SOL left for fees | Saldo SOL treasury, yang membayar biaya setiap klaim |
 | Latest claims | Delapan klaim terbaru: waktu, memo (`snatchdrop|v1|<hari>|<token>`), dan tautan ke setiap transaksi |
-| Atribusi | "Market data provided by CoinGecko" |
+| Atribusi | "On-chain data provided by GeckoTerminal" |
 
 Layar ini memperbarui diri setiap 30 detik dan segera setelah klaim pemain sendiri.
 
@@ -3089,9 +3089,9 @@ flowchart TD
 
 | Di mana | Teks |
 |---|---|
-| Jawaban `/api/villains` | `"attribution": "Data provided by CoinGecko"`, `"attributionUrl": "https://www.coingecko.com/en/api"`, ditambah kolom `source` yang menyebut endpoint-nya |
+| Jawaban `/api/villains` | `"attribution": "On-chain data provided by GeckoTerminal"`, `"attributionUrl": "https://www.geckoterminal.com"`, ditambah kolom `source` yang menyebut endpoint-nya |
 | Aplikasi, tab Hunt | "CoinGecko data, n min ago" di bawah daftar koin |
-| Aplikasi, tab Proof | "Market data provided by CoinGecko" |
+| Aplikasi, tab Proof | "On-chain data provided by GeckoTerminal" |
 | Situs | Atribusi dengan tautan ke CoinGecko API di samping kartu penjaga, di arena hero, dan di footer |
 
 ## Cara penjaga dibangun dari data pasar
@@ -3637,8 +3637,8 @@ Jawaban `200` (satu penjaga ditampilkan; jawaban live berisi sepuluh):
       "archetype": "warden"
     }
   ],
-  "attribution": "Data provided by CoinGecko",
-  "attributionUrl": "https://www.coingecko.com/en/api"
+  "attribution": "On-chain data provided by GeckoTerminal",
+  "attributionUrl": "https://www.geckoterminal.com"
 }
 ```
 
@@ -3808,7 +3808,7 @@ Bentuk data duel yang dipertukarkan aplikasi dengan `/api/duel` dan `/api/claim`
 
 Empat route hanya-baca (`/api/villains`, `/api/stats`, `/api/seeker`, `/api/geo`) tidak butuh key dan menerima permintaan dari origin mana pun, jadi halaman browser, skrip, atau aplikasi lain bisa memanggilnya. Penjaga berubah paling cepat setiap lima menit, jadi polling lebih cepat dari itu hanya mengembalikan jawaban yang sama dari cache edge.
 
-Kalau data penjaga ditampilkan di tempat lain, sertakan atribusi yang ikut di dalamnya: "Data provided by CoinGecko", dengan tautan ke [coingecko.com/en/api](https://www.coingecko.com/en/api).
+Kalau data penjaga ditampilkan di tempat lain, sertakan atribusi yang ikut di dalamnya: "On-chain data provided by GeckoTerminal", dengan tautan ke [geckoterminal.com](https://www.geckoterminal.com).
 
 ### curl dan jq
 
