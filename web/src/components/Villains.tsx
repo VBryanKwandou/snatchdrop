@@ -4,6 +4,7 @@ import type { Key } from '../i18n/en'
 import { MINION_ART, villainArt } from '../lib/art'
 import { compactUsd, num, pct, usd } from '../lib/format'
 import type { Villain, VillainsResponse } from '../lib/types'
+import { GeckoAttribution } from './GeckoAttribution'
 
 function Card({ v, i }: { v: Villain; i: number }) {
   const { t, lang } = useI18n()
@@ -102,10 +103,15 @@ export function Villains({ data, error }: { data: VillainsResponse | null; error
             ? data.villains.map((v, i) => <Card key={v.id} v={v} i={i} />)
             : Array.from({ length: 6 }, (_, i) => <div className="skeleton" key={i} />)}
         </div>
-        <p className="attrib">
-          <a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a>
-          {updated && <span>· {t('villains.updated')} {updated.toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit' })}</span>}
-        </p>
+        <div className="attrib">
+          <GeckoAttribution
+            suffix={
+              updated ? (
+                <span>· {t('villains.updated')} {updated.toLocaleTimeString(lang, { hour: '2-digit', minute: '2-digit' })}</span>
+              ) : undefined
+            }
+          />
+        </div>
       </div>
     </section>
   )

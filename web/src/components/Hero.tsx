@@ -5,6 +5,7 @@ import { WINDUP_MS, startFight, strike, tap, type Fight } from '../lib/duel'
 import { num, usd } from '../lib/format'
 import type { Villain } from '../lib/types'
 import { Download, Play } from './icons'
+import { GeckoAttribution } from './GeckoAttribution'
 import { Room, Viewfinder } from './Room'
 
 const SLOTS = [
@@ -75,7 +76,9 @@ export function Hero({ villains }: { villains: Villain[] | null }) {
               <PhoneGame villains={villains} lang={lang} />
             </div>
           </div>
-          <p className="stage-cap"><a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a> · Solana devnet</p>
+          <div className="stage-cap">
+            <GeckoAttribution compact suffix={<span>· Solana devnet</span>} />
+          </div>
         </div>
       </div>
     </section>

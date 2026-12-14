@@ -5,6 +5,7 @@ import { loadApk } from '../lib/api'
 import { short } from '../lib/format'
 import type { ApkInfo } from '../lib/types'
 import { Chain, Download, Fingerprint, Gauge, Logo } from './icons'
+import { GeckoAttribution } from './GeckoAttribution'
 
 export function VideoSection() {
   const { t } = useI18n()
@@ -106,9 +107,9 @@ export function Footer() {
         <div className="foot-brand">
           <a className="brand" href="#top"><Logo /><span>Snatchdrop</span></a>
           <p>{t('hero.title')}</p>
-          <p className="cg">
-            <a href="https://www.geckoterminal.com" target="_blank" rel="noreferrer">On-chain data provided by GeckoTerminal</a>
-          </p>
+          <div className="cg">
+            <GeckoAttribution />
+          </div>
         </div>
         <nav aria-label="Sections">
           <a href="#how">{t('nav.how')}</a>
