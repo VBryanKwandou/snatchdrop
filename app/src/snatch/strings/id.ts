@@ -93,7 +93,7 @@ const id: Record<Key, string> = {
   'proof.latest': 'Klaim terbaru',
   'proof.none': 'Belum ada klaim.',
   'proof.loading': 'Membaca devnet…',
-  'proof.data': 'Data pasar dari CoinGecko',
+  'proof.data': 'Data on-chain disediakan oleh GeckoTerminal',
 
   'me.kicker': 'Pojokmu',
   'me.wallet': 'Wallet',

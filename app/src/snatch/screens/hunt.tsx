@@ -13,6 +13,7 @@ import { readNumber, readString, writeString } from '../storage'
 import { FONT, hardShadow, useTheme } from '../theme'
 import type { Villain } from '../types'
 import { ART, Card, Chip, Row, T } from '../ui'
+import { GeckoAttribution } from '../components/GeckoAttribution'
 
 // Where coins hover inside the arena, as fractions of its size. Same layout as the web demo.
 const SLOTS = [
@@ -114,7 +115,8 @@ export function HuntScreen() {
       </View>
       {denied && <T v="small">{t('hunt.cameraDenied')}</T>}
       {q.isError && <T v="small" color={c.brick}>{t('hunt.error')}</T>}
-      {q.data && <T v="small">Source: GeckoTerminal · {updated}</T>}
+      {q.data && <GeckoAttribution updated={updated || undefined} />}
+      {!q.data && <GeckoAttribution compact />}
       {q.data && <T v="small">{t('hunt.valueNote')}</T>}
       {q.data && visible.length === 0 && <T v="body">{t('hunt.empty')}</T>}
 

@@ -8,6 +8,7 @@ import { explorerAddress, explorerTx } from '../config'
 import { formatNumber, timeAgo, useI18n } from '../i18n'
 import { FONT, useTheme } from '../theme'
 import { Card, Row, T, short } from '../ui'
+import { GeckoAttribution } from '../components/GeckoAttribution'
 
 // Public proof: the treasury, the prize mint and every claim, read from devnet by the API.
 export function ProofScreen() {
@@ -71,9 +72,7 @@ export function ProofScreen() {
           </View>
         </>
       )}
-      <Pressable onPress={() => void Linking.openURL('https://www.geckoterminal.com')} accessibilityRole="link">
-        <T v="small" style={{ textDecorationLine: 'underline' }}>On-chain data provided by GeckoTerminal</T>
-      </Pressable>
+      <GeckoAttribution />
     </ScrollView>
   )
 }

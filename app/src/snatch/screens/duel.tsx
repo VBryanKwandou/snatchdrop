@@ -17,6 +17,7 @@ import { BRAND, FONT, hardShadow, useTheme } from '../theme'
 import type { Villain } from '../types'
 import { ART, Bar, Btn, Card, Row, T, short, walletError } from '../ui'
 import { TokenLogo } from './hunt'
+import { GeckoAttribution } from '../components/GeckoAttribution'
 
 type Claim =
   | { state: 'idle' }
@@ -133,6 +134,7 @@ export function DuelScreen({ id }: { id: string }) {
                   <Text style={{ fontFamily: FONT.display, fontSize: 24, color: c.ink }}>{formatUsd(ticket.data.prizeUsd, lang)}</Text>
                 </Row>
                 <T v="small">{short(account.address, 6)}</T>
+                <T v="small">{t('me.devnet')}</T>
               </>
             ) : null}
           </Card>
@@ -191,6 +193,7 @@ function Intro({ v }: { v: Villain }) {
           </Row>
         ))}
       </View>
+      <GeckoAttribution compact />
     </View>
   )
 }
@@ -454,6 +457,7 @@ function Won({
       ) : hasTicket && prize != null ? (
         <>
           <T v="body">{t('duel.winBody', { amount: formatUsd(prize, lang) })}</T>
+          <T v="small">{t('me.devnet')}</T>
           {claim.state === 'error' && <T v="small" color={c.brick}>{claim.msg}</T>}
           <Btn
             label={claim.state === 'signing' ? t('duel.signing') : claim.state === 'sending' ? t('duel.sending') : t('duel.claim')}
@@ -470,6 +474,7 @@ function Won({
           <Btn kind="ghost" label={t('duel.another')} onPress={onClose} />
         </>
       )}
+      <GeckoAttribution compact />
     </View>
   )
 }

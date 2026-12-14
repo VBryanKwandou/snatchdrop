@@ -12,7 +12,7 @@ Built for the Solana Mobile track of Long Tail, the CoinGecko API hackathon on S
 |---|---|
 | **Website** | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
 | **Android APK** | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
-| **Walkthrough video** | [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
+| **Walkthrough video** | [X post (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | **Network for prizes** | Solana devnet |
 | **Prize token** | SNATCH, Token-2022, mint [`9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj`](https://explorer.solana.com/address/9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj?cluster=devnet) |
 | **Treasury** | [`kRn6dbZHuTpAGRqDZdF8wJL6sqfMJ4gR9tgS4DJnC8c`](https://explorer.solana.com/address/kRn6dbZHuTpAGRqDZdF8wJL6sqfMJ4gR9tgS4DJnC8c?cluster=devnet) |
@@ -25,7 +25,7 @@ Built for the Solana Mobile track of Long Tail, the CoinGecko API hackathon on S
 | Area | State | How it was checked |
 |---|---|---|
 | Website | Live on Vercel, light and dark themes, 215 languages, opens in the visitor's language | `GET /` returns 200; the live bundle calls `/api/geo` |
-| API | Seven serverless functions live | `GET /api/villains` 200 with 10 coins (2 hidden by the safety filter), `GET /api/stats` 200, `GET /api/geo` 200, `GET /api/seeker` 200 and 400 on a bad address, `POST /api/duel` 400 on a bad wallet, `GET /api/claim` 405 |
+| API | Seven serverless functions live | `GET /api/villains` 200 with 10 coins (2 hidden by the safety filter), `GET /api/stats` 200, `GET /api/geo` 200, `GET /api/seeker?wallet=<address>` 200 and 400 on a bad address, `POST /api/duel` 400 on a bad wallet, `GET /api/claim` 405 |
 | CoinGecko data | Live, server side only | Every `/api/villains` response carries `source` and `attribution` fields |
 | Prize mint and treasury | Live on devnet | 10,000,000 SNATCH minted to the treasury; 9,999,994.14 left after the first claim |
 | Claims | Working end to end | First claim signed by a player wallet and confirmed on devnet on 11 December 2026 |
@@ -131,7 +131,7 @@ If you lose, tap **Fight again**. Without a wallet the fight is a practice round
 
 ## Walkthrough video
 
-[Watch the walkthrough](https://snatchdrop.vercel.app/media/walkthrough.mp4) (1 min 36 s, English narration, English captions in `walkthrough.en.vtt`). It shows the app on Android, the wallet flow with a real signature, the claim landing on devnet and the proof screen.
+Watch the walkthrough on [X (1 min 35 s)](https://x.com/nayrbryanGaming/status/2132066264768233639) or download the full file at [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) (1 min 36 s, English narration, English captions in `walkthrough.en.vtt`). It shows the app on Android, the wallet flow with a real signature, the claim landing on devnet and the proof screen.
 
 | Time | Scene | Narration |
 |---|---|---|
@@ -203,7 +203,7 @@ flowchart LR
 | Wallet on the same device | Mobile Wallet Adapter hands the claim to the wallet app and back, no QR codes or browser extensions |
 | Seeker Genesis Token | Proves one player per Seeker without accounts, emails or KYC |
 
-A browser tab has none of the last two, and the first four feel wrong on a laptop. That is why there is no web version of the game itself: the website explains the game, shows today's live guards and lets a visitor check a wallet for a Genesis Token, but the fight and the claim live in the Android app.
+A browser tab has none of the last two, and the first four feel wrong on a laptop. That is why there is no full web version with live claims: the website explains the game, shows today's live guards, includes a browser practice duel preview to try the mechanics, and lets a visitor check a wallet for a Genesis Token, while the real MWA / Seeker Connect fight and devnet reward claims live in the Android app.
 
 ## The player's journey, step by step
 
@@ -298,7 +298,7 @@ The duel screen has four states.
 | Prize mint | SNATCH mint address, links to the explorer |
 | SOL left for fees | Treasury SOL balance, which pays every claim's fee |
 | Latest claims | The eight most recent claims: time, memo (`snatchdrop|v1|<day>|<token>`) and a link to each transaction |
-| Attribution | "On-chain data provided by GeckoTerminal" |
+| Attribution | Official "Powered by CoinGecko API" logo (linked to https://www.coingecko.com/en/api/) and "On-chain data provided by GeckoTerminal" emblem/link |
 
 The screen refreshes every 30 seconds and right after the player's own claim.
 
@@ -390,8 +390,8 @@ flowchart TD
 | Where | Text |
 |---|---|
 | `/api/villains` response | `"attribution": "On-chain data provided by GeckoTerminal"`, `"attributionUrl": "https://www.geckoterminal.com"`, plus a `source` field naming the endpoints |
-| App, Hunt tab | "CoinGecko data, n min ago" under the coin list |
-| App, Proof tab | "On-chain data provided by GeckoTerminal" |
+| App, Hunt & Duel tabs | Official "Powered by CoinGecko API" logo (`https://www.coingecko.com/en/api/`) + "On-chain data provided by GeckoTerminal" (`https://www.geckoterminal.com`) alongside "CoinGecko data, n min ago" |
+| App, Proof tab | Official "Powered by CoinGecko API" logo (`https://www.coingecko.com/en/api/`) and "On-chain data provided by GeckoTerminal" (`https://www.geckoterminal.com`) |
 | Website | Attribution with a link to CoinGecko API next to the villain cards, under the hero arena and in the footer |
 
 ## How a guard is built from market data
@@ -1545,7 +1545,7 @@ Snatchdrop is prepared for the Solana dApp Store as a native Android app. The st
 | Splash | The mark on night `#16120e` |
 | Category | Games |
 | Short description | Airdrops you have to fight for. |
-| Website, privacy, terms | `https://snatchdrop.vercel.app`, `/privacy.html`, `/terms.html` |
+| Website, privacy, terms | `https://snatchdrop.vercel.app`, `/privacy`, `/terms` |
 
 ### Listing text
 
@@ -1566,7 +1566,7 @@ Snatchdrop is prepared for the Solana dApp Store as a native Android app. The st
 1. Sign in to the [Solana dApp Store Publisher Portal](https://publish.solanamobile.com) with the publisher wallet and complete the publisher profile.
 2. Create a new app with the package name `app.snatchdrop` and fill in the listing text above, the icon, the screenshots from `docs/screens/` and the walkthrough video.
 3. Upload the signed release APK.
-4. Fill in the privacy policy (`https://snatchdrop.vercel.app/privacy.html`), the content rating questionnaire and the contact details.
+4. Fill in the privacy policy (`https://snatchdrop.vercel.app/privacy`), the content rating questionnaire and the contact details.
 5. Submit for review. The portal mints the app's on-chain release record with the publisher wallet.
 
 For every update: raise `versionCode` in `app/app.json`, rebuild with the same keystore, and upload the new APK to the same app entry.
@@ -2459,7 +2459,7 @@ The seven guard portraits, the minion, the logo mark and the drawn room were dra
 | Camera picture | Drawing the room | Never leaves the phone, never recorded |
 | Motion sensor | Moving the view | Never leaves the phone |
 
-There are no accounts, no cookies, no analytics and no ad trackers. The full text is at [snatchdrop.vercel.app/privacy.html](https://snatchdrop.vercel.app/privacy.html).
+There are no accounts, no cookies, no analytics and no ad trackers. The full text is at [snatchdrop.vercel.app/privacy](https://snatchdrop.vercel.app/privacy).
 
 ### Android permissions
 
@@ -2477,7 +2477,7 @@ There are no accounts, no cookies, no analytics and no ad trackers. The full tex
 | App type check | `npx tsc --noEmit` in `app/` | Pass, 0 errors | 12 Dec 2026 |
 | Website type check and build | `npm run build` in `web/` | Pass | 12 Dec 2026 |
 | Android native project | `npx expo prebuild -p android --clean` | Pass, release signing injected by the plugin | 12 Dec 2026 |
-| Release APK | `./gradlew assembleRelease` | Pass (gradlew assembleRelease, 98 MB) | 12 Dec 2026 |
+| Release APK | `./gradlew assembleRelease` | Pass (gradlew assembleRelease, 98.4 MB; SHA-256: `4a11e98fc70cfd8cb797b6f1f844f23b9d854db58447575351efac95f1454947`) | 12 Dec 2026 |
 | APK signature | `apksigner verify --print-certs` | Signed by CN=Snatchdrop, O=Snatchdrop, C=ID | 12 Dec 2026 |
 | API end to end | `node scripts/api-test.mjs`: villains → duel → claim → player signs → submit, against live CoinGecko and devnet | Claim confirmed on devnet, transaction `5wcBtEkC…eMzZ4UUCV` | 11 Dec 2026 |
 | Production API | `curl` on every route | `villains` 200 (10 coins, 2 hidden), `stats` 200, `geo` 200, `seeker` 200 / 400, `duel` 400 on a bad wallet, `claim` 405 on GET | 12 Dec 2026 |
@@ -2493,11 +2493,11 @@ There are no accounts, no cookies, no analytics and no ad trackers. The full tex
 | Web build | `npm run build` in `web/` | Pass |
 | App types | `npx tsc --noEmit` in `app/` | Pass |
 | Translations | `node scripts/check-locales.mjs --dry` in `web/` | 0 strings fall back, website and app |
-| Release APK | `gradlew assembleRelease` | Pass, 98 MB |
+| Release APK | `gradlew assembleRelease` | Pass, 98.4 MB (SHA-256: `4a11e98fc70cfd8cb797b6f1f844f23b9d854db58447575351efac95f1454947`) |
 | APK signature | `apksigner verify --print-certs` | Signed by `CN=Snatchdrop, O=Snatchdrop, C=ID`, not a debug key |
 | APK metadata | `aapt dump badging` | `app.snatchdrop`, versionCode 1, versionName 1.0.0, minSdk 24 |
 | On the emulator | Android 15 emulator with the Mobile Wallet Adapter Fake Wallet | Live guards load from `/api/villains`; wallet connects; duel against CALYPSO won (25 taps); claim screen opens the wallet for signing |
-| Live API | `curl` against production | `/api/villains`, `/api/stats`, `/api/seeker`, `/api/geo` return 200 |
+| Live API | `curl` against production | `/api/villains`, `/api/stats`, `/api/seeker?wallet=<address>`, `/api/geo` return 200 |
 
 ## Troubleshooting
 
@@ -2593,7 +2593,7 @@ Funded campaigns where token teams put up real tokens on mainnet, push alerts wh
 | API key out of the APK | All CoinGecko calls go through the Snatchdrop API; the key is only in server environment variables | `web/api/_lib/cg.js` |
 | Deployed | Website and API live; prizes on devnet | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
 | Installable APK linked from the README | Signed release APK | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
-| Demo video up to 3 minutes | Walkthrough with voice-over, showing the wallet flow | [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
+| Demo video up to 3 minutes | Walkthrough with voice-over, showing the wallet flow | [X (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | README with setup, `.env.example`, CoinGecko and Solana Mobile sections, screenshots | This file, `.env.example` in the root, screenshots in `docs/screens/` | |
 | Only makes sense on a phone | Camera room, motion sensor, haptics, same-device wallet, Seeker Genesis Token | [Why it only makes sense on a phone](#why-it-only-makes-sense-on-a-phone) |
 | Seeker-specific features (bonus) | Seeker Genesis Token check with member number, full prize for Seeker owners | `web/api/seeker.js` |
@@ -2716,7 +2716,7 @@ Dibuat untuk track Solana Mobile di Long Tail, hackathon CoinGecko API di Solana
 |---|---|
 | **Situs** | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
 | **APK Android** | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
-| **Video walkthrough** | [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
+| **Video walkthrough** | [X post (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | **Jaringan hadiah** | Solana devnet |
 | **Token hadiah** | SNATCH, Token-2022, mint [`9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj`](https://explorer.solana.com/address/9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj?cluster=devnet) |
 | **Treasury** | [`kRn6dbZHuTpAGRqDZdF8wJL6sqfMJ4gR9tgS4DJnC8c`](https://explorer.solana.com/address/kRn6dbZHuTpAGRqDZdF8wJL6sqfMJ4gR9tgS4DJnC8c?cluster=devnet) |
@@ -2729,7 +2729,7 @@ Dibuat untuk track Solana Mobile di Long Tail, hackathon CoinGecko API di Solana
 | Bagian | Keadaan | Cara pengecekannya |
 |---|---|---|
 | Situs | Live di Vercel, tema terang dan gelap, 215 bahasa, terbuka dalam bahasa pengunjung | `GET /` menjawab 200; bundle live memanggil `/api/geo` |
-| API | Tujuh fungsi serverless live | `GET /api/villains` 200 dengan 10 koin (2 disembunyikan filter keamanan), `GET /api/stats` 200, `GET /api/geo` 200, `GET /api/seeker` 200 dan 400 untuk alamat salah, `POST /api/duel` 400 untuk dompet salah, `GET /api/claim` 405 |
+| API | Tujuh fungsi serverless live | `GET /api/villains` 200 dengan 10 koin (2 disembunyikan filter keamanan), `GET /api/stats` 200, `GET /api/geo` 200, `GET /api/seeker?wallet=<alamat>` 200 dan 400 untuk alamat salah, `POST /api/duel` 400 untuk dompet salah, `GET /api/claim` 405 |
 | Data CoinGecko | Live, hanya di sisi server | Setiap jawaban `/api/villains` membawa kolom `source` dan `attribution` |
 | Mint hadiah dan treasury | Live di devnet | 10.000.000 SNATCH dicetak ke treasury; tersisa 9.999.994,14 setelah klaim pertama |
 | Klaim | Berjalan dari awal sampai akhir | Klaim pertama ditandatangani dompet pemain dan terkonfirmasi di devnet pada 11 Desember 2026 |
@@ -2827,11 +2827,11 @@ Kalau kalah, ketuk **Fight again**. Tanpa dompet, duel menjadi ronde latihan, ja
 
 | Hunt | Duel | Klaim | Situs |
 |---|---|---|---|
-| ![Layar Hunt: koin melayang di ruangan](docs/screens/app-hunt.png) | ![Layar Duel: mengetuk penjaga](docs/screens/app-duel.png) | ![Layar klaim: hadiah masuk dompet](docs/screens/app-claim.png) | ![Bagian hero situs](docs/screens/web-hero.png) |
+| [Screenshot: Layar Hunt — koin melayang di ruangan](docs/screens/app-hunt.png) | [Screenshot: Layar Duel — mengetuk penjaga](docs/screens/app-duel.png) | [Screenshot: Layar klaim — hadiah masuk dompet](docs/screens/app-claim.png) | [Screenshot: Bagian hero situs](docs/screens/web-hero.png) |
 
 ## Video walkthrough
 
-[Tonton walkthrough](https://snatchdrop.vercel.app/media/walkthrough.mp4) (1 min 36 s, narasi bahasa Inggris, teks bahasa Inggris di `walkthrough.en.vtt`). Video ini menunjukkan aplikasi di Android, alur dompet dengan tanda tangan sungguhan, klaim yang masuk ke devnet, dan layar bukti.
+Tonton walkthrough di [X (1 min 35 s)](https://x.com/nayrbryanGaming/status/2132066264768233639) atau unduh berkasnya di [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) (1 min 36 s, narasi bahasa Inggris, teks bahasa Inggris di `walkthrough.en.vtt`). Video ini menunjukkan aplikasi di Android, alur dompet dengan tanda tangan sungguhan, klaim yang masuk ke devnet, dan layar bukti.
 
 | Waktu | Adegan | Narasi (bahasa Inggris, dengan terjemahan) |
 |---|---|---|
@@ -2903,7 +2903,7 @@ flowchart LR
 | Dompet di perangkat yang sama | Mobile Wallet Adapter menyerahkan klaim ke aplikasi dompet lalu kembali lagi, tanpa kode QR atau ekstensi browser |
 | Seeker Genesis Token | Membuktikan satu pemain per Seeker tanpa akun, email, atau KYC |
 
-Tab browser tidak punya dua kemampuan terakhir, dan empat yang pertama terasa janggal di laptop. Karena itu tidak ada versi web dari game-nya: situs menjelaskan game, menampilkan penjaga hari ini secara live, dan memungkinkan pengunjung memeriksa Genesis Token sebuah dompet, tetapi duel dan klaimnya ada di aplikasi Android.
+Tab browser tidak punya dua kemampuan terakhir, dan empat yang pertama terasa janggal di laptop. Karena itu tidak ada versi web penuh dengan klaim dompet: situs menjelaskan game, menampilkan penjaga hari ini secara live, menyediakan pratinjau duel latihan di browser untuk mencoba mekaniknya, dan memungkinkan pengunjung memeriksa Genesis Token sebuah dompet, tetapi duel MWA / Seeker Connect sungguhan dan klaim hadiah devnet berjalan native di aplikasi Android.
 
 ## Perjalanan pemain, langkah demi langkah
 
@@ -2998,7 +2998,7 @@ Layar duel punya empat keadaan.
 | Prize mint | Alamat mint SNATCH, tertaut ke explorer |
 | SOL left for fees | Saldo SOL treasury, yang membayar biaya setiap klaim |
 | Latest claims | Delapan klaim terbaru: waktu, memo (`snatchdrop|v1|<hari>|<token>`), dan tautan ke setiap transaksi |
-| Atribusi | "On-chain data provided by GeckoTerminal" |
+| Atribusi | Logo resmi "Powered by CoinGecko API" (`https://www.coingecko.com/en/api/`) dan "On-chain data provided by GeckoTerminal" (`https://www.geckoterminal.com`) |
 
 Layar ini memperbarui diri setiap 30 detik dan segera setelah klaim pemain sendiri.
 
@@ -3090,8 +3090,8 @@ flowchart TD
 | Di mana | Teks |
 |---|---|
 | Jawaban `/api/villains` | `"attribution": "On-chain data provided by GeckoTerminal"`, `"attributionUrl": "https://www.geckoterminal.com"`, ditambah kolom `source` yang menyebut endpoint-nya |
-| Aplikasi, tab Hunt | "CoinGecko data, n min ago" di bawah daftar koin |
-| Aplikasi, tab Proof | "On-chain data provided by GeckoTerminal" |
+| Aplikasi, tab Hunt & Duel | Logo resmi "Powered by CoinGecko API" (`https://www.coingecko.com/en/api/`) + "On-chain data provided by GeckoTerminal" (`https://www.geckoterminal.com`) bersama "CoinGecko data, n min ago" |
+| Aplikasi, tab Proof | Logo resmi "Powered by CoinGecko API" (`https://www.coingecko.com/en/api/`) dan "On-chain data provided by GeckoTerminal" (`https://www.geckoterminal.com`) |
 | Situs | Atribusi dengan tautan ke CoinGecko API di samping kartu penjaga, di arena hero, dan di footer |
 
 ## Cara penjaga dibangun dari data pasar
@@ -4245,7 +4245,7 @@ Snatchdrop disiapkan untuk Solana dApp Store sebagai aplikasi Android native. St
 | Splash | Tanda Snatchdrop di atas warna night `#16120e` |
 | Kategori | Games |
 | Deskripsi singkat | Airdrops you have to fight for. |
-| Situs, privasi, ketentuan | `https://snatchdrop.vercel.app`, `/privacy.html`, `/terms.html` |
+| Situs, privasi, ketentuan | `https://snatchdrop.vercel.app`, `/privacy`, `/terms` |
 
 ### Teks listing
 
@@ -4268,7 +4268,7 @@ Teks listing ditulis dalam bahasa Inggris, bahasa utama store. Teks lengkapnya a
 1. Masuk ke [Solana dApp Store Publisher Portal](https://publish.solanamobile.com) dengan dompet penerbit dan lengkapi profil penerbit.
 2. Buat aplikasi baru dengan nama paket `app.snatchdrop` lalu isi teks listing, ikon, tangkapan layar dari `docs/screens/`, dan video walkthrough.
 3. Unggah APK rilis yang sudah ditandatangani.
-4. Isi kebijakan privasi (`https://snatchdrop.vercel.app/privacy.html`), kuesioner rating konten, dan detail kontak.
+4. Isi kebijakan privasi (`https://snatchdrop.vercel.app/privacy`), kuesioner rating konten, dan detail kontak.
 5. Kirim untuk ditinjau. Portal mencetak catatan rilis on-chain aplikasi dengan dompet penerbit.
 
 Untuk setiap pembaruan: naikkan `versionCode` di `app/app.json`, build ulang dengan keystore yang sama, dan unggah APK baru ke entri aplikasi yang sama.
@@ -5161,7 +5161,7 @@ Tujuh potret penjaga, minion, tanda logo, dan gambar ruangan digambar khusus unt
 | Gambar kamera | Menggambar ruangan | Tidak pernah keluar dari ponsel, tidak pernah direkam |
 | Sensor gerak | Menggeser tampilan | Tidak pernah keluar dari ponsel |
 
-Tidak ada akun, cookie, analitik, atau pelacak iklan. Teks lengkapnya ada di [snatchdrop.vercel.app/privacy.html](https://snatchdrop.vercel.app/privacy.html).
+Tidak ada akun, cookie, analitik, atau pelacak iklan. Teks lengkapnya ada di [snatchdrop.vercel.app/privacy](https://snatchdrop.vercel.app/privacy).
 
 ### Izin Android
 
@@ -5179,7 +5179,7 @@ Tidak ada akun, cookie, analitik, atau pelacak iklan. Teks lengkapnya ada di [sn
 | Cek tipe aplikasi | `npx tsc --noEmit` di `app/` | Lolos, 0 error | 12 Des 2026 |
 | Cek tipe dan build situs | `npm run build` di `web/` | Lolos | 12 Des 2026 |
 | Proyek native Android | `npx expo prebuild -p android --clean` | Lolos, tanda tangan rilis disisipkan oleh plugin | 12 Des 2026 |
-| APK rilis | `./gradlew assembleRelease` | Lolos (gradlew assembleRelease, 98 MB) | 12 Des 2026 |
+| APK rilis | `./gradlew assembleRelease` | Lolos (gradlew assembleRelease, 98.4 MB; SHA-256: `4a11e98fc70cfd8cb797b6f1f844f23b9d854db58447575351efac95f1454947`) | 12 Des 2026 |
 | Tanda tangan APK | `apksigner verify --print-certs` | Ditandatangani CN=Snatchdrop, O=Snatchdrop, C=ID | 12 Des 2026 |
 | API end to end | `node scripts/api-test.mjs`: villains → duel → claim → pemain menandatangani → submit, terhadap CoinGecko dan devnet live | Klaim terkonfirmasi di devnet, transaksi `5wcBtEkC…eMzZ4UUCV` | 11 Des 2026 |
 | API produksi | `curl` ke setiap rute | `villains` 200 (10 koin, 2 disembunyikan), `stats` 200, `geo` 200, `seeker` 200 / 400, `duel` 400 untuk dompet salah, `claim` 405 untuk GET | 12 Des 2026 |
@@ -5195,11 +5195,11 @@ Tidak ada akun, cookie, analitik, atau pelacak iklan. Teks lengkapnya ada di [sn
 | Build web | `npm run build` di `web/` | Lolos |
 | Tipe aplikasi | `npx tsc --noEmit` di `app/` | Lolos |
 | Terjemahan | `node scripts/check-locales.mjs --dry` di `web/` | 0 teks jatuh ke bahasa Inggris, web dan aplikasi |
-| APK rilis | `gradlew assembleRelease` | Lolos, 98 MB |
+| APK rilis | `gradlew assembleRelease` | Lolos, 98.4 MB (SHA-256: `4a11e98fc70cfd8cb797b6f1f844f23b9d854db58447575351efac95f1454947`) |
 | Tanda tangan APK | `apksigner verify --print-certs` | Ditandatangani `CN=Snatchdrop, O=Snatchdrop, C=ID`, bukan kunci debug |
 | Metadata APK | `aapt dump badging` | `app.snatchdrop`, versionCode 1, versionName 1.0.0, minSdk 24 |
 | Di emulator | Emulator Android 15 dengan Fake Wallet Mobile Wallet Adapter | Guard live dimuat dari `/api/villains`; wallet terhubung; duel melawan CALYPSO menang (25 ketukan); layar klaim membuka wallet untuk tanda tangan |
-| API produksi | `curl` ke produksi | `/api/villains`, `/api/stats`, `/api/seeker`, `/api/geo` menjawab 200 |
+| API produksi | `curl` ke produksi | `/api/villains`, `/api/stats`, `/api/seeker?wallet=<alamat>`, `/api/geo` menjawab 200 |
 
 ## Pemecahan masalah
 
@@ -5295,7 +5295,7 @@ Kampanye berdana tempat tim token menyediakan token sungguhan di mainnet, notifi
 | Kunci API tidak ada di APK | Semua panggilan CoinGecko lewat API Snatchdrop; kuncinya hanya ada di environment variable server | `web/api/_lib/cg.js` |
 | Sudah di-deploy | Situs dan API live; hadiah di devnet | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
 | APK yang bisa dipasang, ditautkan dari README | APK rilis bertanda tangan | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
-| Video demo maksimal 3 menit | Walkthrough dengan narasi, menampilkan alur dompet | [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
+| Video demo maksimal 3 menit | Walkthrough dengan narasi, menampilkan alur dompet | [X (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | README dengan langkah setup, `.env.example`, bagian CoinGecko dan Solana Mobile, tangkapan layar | File ini, `.env.example` di folder utama, tangkapan layar di `docs/screens/` | |
 | Hanya masuk akal di ponsel | Ruangan kamera, sensor gerak, haptic, dompet di perangkat yang sama, Seeker Genesis Token | [Kenapa hanya masuk akal di ponsel](#kenapa-hanya-masuk-akal-di-ponsel) |
 | Fitur khusus Seeker (bonus) | Cek Seeker Genesis Token dengan nomor anggota, hadiah penuh untuk pemilik Seeker | `web/api/seeker.js` |
