@@ -11,7 +11,7 @@ Built for the Solana Mobile track of Long Tail, the CoinGecko API hackathon on S
 | | |
 |---|---|
 | **Website** | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
-| **Android APK** | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
+| **Android APK** | [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) |
 | **Walkthrough video** | [X post (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | **Network for prizes** | Solana devnet |
 | **Prize token** | SNATCH, Token-2022, mint [`9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj`](https://explorer.solana.com/address/9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj?cluster=devnet) |
@@ -108,7 +108,7 @@ Built for the Solana Mobile track of Long Tail, the CoinGecko API hackathon on S
 
 This is the path a reviewer can follow on a Seeker, on any Android phone, or on an emulator.
 
-1. **Install the app.** Open [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) on the phone, or scan the QR code in the "Play it on your phone" section of the website. Android asks once to allow installs from the browser; accept, then install.
+1. **Install the app.** Open [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) on the phone, or scan the QR code in the "Play it on your phone" section of the website. Android asks once to allow installs from the browser; accept, then install.
 2. **Have a Mobile Wallet Adapter wallet ready.**
    - On a Seeker, Seed Vault Wallet is already there.
    - On other phones, Phantom or Solflare work. In Phantom, turn on *Settings → Developer Settings → Testnet Mode* so it shows devnet transactions.
@@ -2592,7 +2592,7 @@ Funded campaigns where token teams put up real tokens on mainnet, push alerts wh
 | CoinGecko attribution | In the API responses, on the Hunt and Proof screens and on the website | [Attribution](#attribution) |
 | API key out of the APK | All CoinGecko calls go through the Snatchdrop API; the key is only in server environment variables | `web/api/_lib/cg.js` |
 | Deployed | Website and API live; prizes on devnet | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
-| Installable APK linked from the README | Signed release APK | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
+| Installable APK linked from the README | Signed release APK | [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) |
 | Demo video up to 3 minutes | Walkthrough with voice-over, showing the wallet flow | [X (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | README with setup, `.env.example`, CoinGecko and Solana Mobile sections, screenshots | This file, `.env.example` in the root, screenshots in `docs/screens/` | |
 | Only makes sense on a phone | Camera room, motion sensor, haptics, same-device wallet, Seeker Genesis Token | [Why it only makes sense on a phone](#why-it-only-makes-sense-on-a-phone) |
@@ -2715,7 +2715,7 @@ Dibuat untuk track Solana Mobile di Long Tail, hackathon CoinGecko API di Solana
 | | |
 |---|---|
 | **Situs** | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
-| **APK Android** | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
+| **APK Android** | [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) |
 | **Video walkthrough** | [X post (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [snatchdrop.vercel.app/media/walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | **Jaringan hadiah** | Solana devnet |
 | **Token hadiah** | SNATCH, Token-2022, mint [`9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj`](https://explorer.solana.com/address/9JX6P83g4JdZPmytZoQynhjMX1xEAS4RVyAfWAQGpkAj?cluster=devnet) |
@@ -2808,7 +2808,7 @@ Dibuat untuk track Solana Mobile di Long Tail, hackathon CoinGecko API di Solana
 
 Ini jalur yang bisa diikuti penilai di Seeker, di ponsel Android apa pun, atau di emulator.
 
-1. **Pasang aplikasinya.** Buka [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) di ponsel, atau pindai kode QR di bagian "Play it on your phone" pada situs. Android akan meminta izin sekali untuk memasang dari browser; setujui, lalu pasang.
+1. **Pasang aplikasinya.** Buka [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) di ponsel, atau pindai kode QR di bagian "Play it on your phone" pada situs. Android akan meminta izin sekali untuk memasang dari browser; setujui, lalu pasang.
 2. **Siapkan dompet Mobile Wallet Adapter.**
    - Di Seeker, Seed Vault Wallet sudah tersedia.
    - Di ponsel lain, Phantom atau Solflare bisa dipakai. Di Phantom, nyalakan *Settings → Developer Settings → Testnet Mode* supaya transaksi devnet terlihat.
@@ -5294,7 +5294,7 @@ Kampanye berdana tempat tim token menyediakan token sungguhan di mainnet, notifi
 | Atribusi CoinGecko | Di jawaban API, di layar Hunt dan Proof, dan di situs | [Atribusi](#atribusi) |
 | Kunci API tidak ada di APK | Semua panggilan CoinGecko lewat API Snatchdrop; kuncinya hanya ada di environment variable server | `web/api/_lib/cg.js` |
 | Sudah di-deploy | Situs dan API live; hadiah di devnet | [snatchdrop.vercel.app](https://snatchdrop.vercel.app) |
-| APK yang bisa dipasang, ditautkan dari README | APK rilis bertanda tangan | [GitHub release v1.0.0](https://github.com/bryankwandou/snatchdrop/releases/latest/download/snatchdrop.apk) |
+| APK yang bisa dipasang, ditautkan dari README | APK rilis bertanda tangan | [snatchdrop.apk v1.0.0 (98.4 MB)](https://snatchdrop.vercel.app/snatchdrop.apk) |
 | Video demo maksimal 3 menit | Walkthrough dengan narasi, menampilkan alur dompet | [X (1:35)](https://x.com/nayrbryanGaming/status/2132066264768233639) · [walkthrough.mp4](https://snatchdrop.vercel.app/media/walkthrough.mp4) |
 | README dengan langkah setup, `.env.example`, bagian CoinGecko dan Solana Mobile, tangkapan layar | File ini, `.env.example` di folder utama, tangkapan layar di `docs/screens/` | |
 | Hanya masuk akal di ponsel | Ruangan kamera, sensor gerak, haptic, dompet di perangkat yang sama, Seeker Genesis Token | [Kenapa hanya masuk akal di ponsel](#kenapa-hanya-masuk-akal-di-ponsel) |
