@@ -7,6 +7,9 @@ export const MAX_CATCHES_PER_DAY = 100
 export const PLAYER_HIT = 10
 export const MINION_HP = 40
 
+// mint_authority and freeze_authority answer "yes" or "no"; is_honeypot answers true, false or "unknown".
+export const isHoneypot = (flag) => flag === true || /^(true|yes)$/i.test(String(flag))
+
 export function hourlyVolatility(ohlcv) {
   // ohlcv_list is newest first: [ts, o, h, l, c, v]
   const closes = ohlcv.map((x) => Number(x[4])).filter((x) => x > 0).reverse()
@@ -24,7 +27,7 @@ export function computeStats({ liquidityUsd, sigma, top10, sells, buys, freeze, 
   let hidden = false
   if (infoMissing) { hidden = true; reasons.push('token safety data could not be read') }
   if (gtScore != null && gtScore < 50) { hidden = true; reasons.push(`GeckoTerminal score ${Math.round(gtScore)} is below 50`) }
-  if (honeypot === 'yes') { hidden = true; reasons.push('flagged as a honeypot') }
+  if (isHoneypot(honeypot)) { hidden = true; reasons.push('flagged as a honeypot') }
   if (!(liquidityUsd > 1000)) { hidden = true; reasons.push('pool liquidity under $1,000') }
 
   const attackMs = Math.round(clamp(2 - 3 * (sigma ?? 0.1), 0.6, 2) * 1000)

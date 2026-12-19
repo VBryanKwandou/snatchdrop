@@ -410,7 +410,7 @@ Every guard stat comes from one CoinGecko field through one fixed rule. Nothing 
 | Freeze | `freeze_authority` | If set, the guard can freeze the player's taps for 1.5 s, once per fight | The issuer can freeze holders' token accounts |
 | Print | `mint_authority` | If set, the guard heals 20% of its health, once per fight | The issuer can mint more supply at any time |
 | New pool | `pool_created_at` | Under 24 hours old: the prize is halved | Fresh pools are the ones most often pulled |
-| Safety filter | GeckoTerminal score, `is_honeypot`, liquidity, token info | Score under 50, honeypot "yes", liquidity under $1,000, or no token info: the coin never appears | The game must never point people at a trap |
+| Safety filter | GeckoTerminal score, `is_honeypot`, liquidity, token info | Score under 50, honeypot flag `true`, liquidity under $1,000, or no token info: the coin never appears | The game must never point people at a trap |
 
 ### Why 0.5% of liquidity
 
@@ -3110,7 +3110,7 @@ Setiap statistik penjaga berasal dari satu kolom CoinGecko lewat satu aturan tet
 | Bekukan | `freeze_authority` | Bila ada, penjaga bisa membekukan ketukan pemain selama 1,5 dtk, sekali per duel | Penerbit bisa membekukan akun token para pemegang |
 | Cetak | `mint_authority` | Bila ada, penjaga memulihkan 20% darahnya, sekali per duel | Penerbit bisa mencetak suplai baru kapan saja |
 | Pool baru | `pool_created_at` | Umur di bawah 24 jam: hadiah dibagi dua | Pool yang masih baru paling sering ditarik pembuatnya |
-| Filter keamanan | Skor GeckoTerminal, `is_honeypot`, likuiditas, info token | Skor di bawah 50, honeypot "yes", likuiditas di bawah $1.000, atau info token tidak ada: koin tidak pernah muncul | Game tidak boleh mengarahkan orang ke jebakan |
+| Filter keamanan | Skor GeckoTerminal, `is_honeypot`, likuiditas, info token | Skor di bawah 50, honeypot flag `true`, likuiditas di bawah $1.000, atau info token tidak ada: koin tidak pernah muncul | Game tidak boleh mengarahkan orang ke jebakan |
 
 ### Kenapa 0,5% dari likuiditas
 
